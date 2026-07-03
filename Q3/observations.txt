@@ -1,0 +1,24 @@
+1. File Creation
+The original.txt file was created using the echo command to serve as the source file for the experiment.
+Its contents were verified using the cat command before creating any links.
+This file was used to compare the behavior of hard and symbolic links.
+
+2. Hard Link
+The ln command created a hard link that shared the same inode as the original file.
+Both filenames referred to the same data stored on the disk.
+Even after deleting the original filename, the hard link continued to access the file successfully.
+
+3. Symbolic Link
+The ln -s command created a symbolic link that stored the path to the original file.
+Unlike a hard link, it had a different inode and depended on the existence of the target file.
+After deleting the original file, the symbolic link became broken.
+
+4. Metadata
+The stat command displayed detailed metadata such as inode number, permissions, ownership, timestamps, and file size.
+Comparing the metadata confirmed that the hard link shared the same inode as the original file.
+The symbolic link had its own metadata because it is a separate filesystem object.
+
+5. File Deletion Test
+The original file was deleted using the rm command to observe the behavior of both links.
+The hard link continued to function because the file data still existed through the shared inode.
+The symbolic link failed because it pointed to a path that no longer existed.

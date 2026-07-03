@@ -1,0 +1,25 @@
+Storage Health Assessment Report
+
+1. Available Storage Devices
+The lsblk command listed all available storage devices, partitions, and their mount points.
+This information helps identify the storage layout of the Linux system.
+
+2. Mounted File Systems
+The mount command displayed the currently mounted file systems.
+It confirmed which partitions and virtual file systems were actively mounted.
+
+3. Disk Usage Statistics
+The df -h command displayed the total, used, and available storage space in a human-readable format.
+This information is useful for monitoring storage utilization and planning future storage requirements.
+
+4. Inode Utilization
+The df -i command displayed inode usage for each mounted file system.
+The inode usage was within acceptable limits, indicating sufficient capacity for creating additional files.
+
+5. Storage Health Observations
+The storage devices appeared to be functioning normally with adequate free space available.
+No abnormal disk usage or inode exhaustion was observed during the assessment.
+
+6. Recommendations
+Regularly monitor disk usage and inode utilization to prevent storage-related issues.
+Remove unnecessary files, archive old data, and perform periodic backups to maintain storage health.

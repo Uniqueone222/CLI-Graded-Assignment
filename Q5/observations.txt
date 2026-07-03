@@ -1,0 +1,24 @@
+1. lsblk
+The lsblk command displayed all available storage devices, partitions, and their mount points.
+It provided a clear overview of the storage hardware connected to the system.
+This information is useful for understanding the system's storage configuration.
+
+2. mount
+The mount command displayed the mounted file systems currently available in the operating system.
+It confirmed that the required file systems were successfully mounted and accessible.
+This helps verify the storage environment before performing administrative tasks.
+
+3. df -h
+The df -h command displayed disk usage statistics in a human-readable format.
+It showed the total, used, and available storage space for each mounted file system.
+This information is useful for monitoring storage utilization and capacity.
+
+4. df -i
+The df -i command displayed inode usage for each mounted file system.
+The output confirmed that sufficient inodes were available for creating new files.
+Monitoring inode usage is important because a filesystem can run out of inodes even when disk space remains.
+
+5. du -sh ~
+The du -sh command calculated the total storage used by the home directory.
+It provided a quick summary of the disk space consumed by user files.
+This helps identify how much personal storage is currently being used.

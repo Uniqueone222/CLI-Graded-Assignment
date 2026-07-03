@@ -1,0 +1,27 @@
+Secure Project Workspace Report
+
+1. Directory Structure Created
+ProjectWorkspace
+├── Documents
+└── Reports
+
+2. Permissions Before Modification
+The ProjectWorkspace directory was created with the default permissions assigned by the Linux system.
+The default permissions allowed the owner full access while providing limited access to the group and others.
+
+3. Permissions After Modification
+The permissions were changed using the chmod 700 command.
+Owner: Read, Write, Execute
+Group: No Permission
+Others: No Permission
+
+4. Ownership Details
+Owner: eklavya
+Group: eklavya
+
+5. Umask Value Used
+0022
+
+6. Security Purpose
+Restricting permissions to 700 ensures that only the owner can access, modify, or execute files inside the project workspace.
+This protects sensitive project data from unauthorized users.

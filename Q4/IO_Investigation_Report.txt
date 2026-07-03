@@ -1,0 +1,25 @@
+File Access and I/O Investigation Report
+
+1. Open Files
+The lsof command was used to display the files currently opened by running processes.
+It provides information about the process ID, user, file descriptor, and the file being accessed.
+
+2. File Descriptors
+The /proc/self/fd directory was examined to view the file descriptors of the current shell.
+Standard Input (0), Standard Output (1), and Standard Error (2) were identified as the default file descriptors used for input and output operations.
+
+3. Output Redirection
+The echo command was redirected using the '>' operator to create output.txt.
+The contents of the file were verified using the cat command.
+
+4. Error Redirection
+The ls command was executed on a non-existent file and the error message was redirected to error.txt using the '2>' operator.
+This demonstrated that standard error can be stored separately from standard output.
+
+5. Resource Limits
+The ulimit -a command displayed the resource limits configured for the current user.
+These limits control the maximum resources a process can use, improving system stability.
+
+6. Conclusion
+Linux provides powerful mechanisms for managing file access and input/output operations.
+Redirection, file descriptors, and resource limits improve system control, debugging, and process management.

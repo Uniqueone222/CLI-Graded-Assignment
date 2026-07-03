@@ -1,0 +1,24 @@
+1. mkdir
+The mkdir command was used to create the ProjectWorkspace directory along with the Documents and Reports subdirectories.
+This organized the project into a structured workspace for storing files and reports.
+A proper directory structure makes file management easier and improves organization.
+
+2. ls -R
+The ls -R command displayed the complete directory structure recursively.
+It confirmed that all required folders were created successfully.
+This helped verify the workspace organization before proceeding.
+
+3. ls -ld
+The ls -ld command displayed the permissions, owner, and group of the ProjectWorkspace directory.
+It was used before and after changing permissions to compare the access rights.
+This confirmed that the permission changes were successfully applied.
+
+4. chmod 700
+The chmod 700 command restricted access to the ProjectWorkspace directory.
+Only the owner was granted read, write, and execute permissions, while all other users were denied access.
+This improves security by protecting project files from unauthorized access.
+
+5. umask
+The umask command displayed the default permission mask, which was 0022.
+This value determines the default permissions assigned to newly created files and directories.
+Understanding the umask helps explain why files receive specific default permissions.
